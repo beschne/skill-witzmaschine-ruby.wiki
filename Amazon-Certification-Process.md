@@ -1,5 +1,3 @@
-# Amazon Certification Process
-
 Shortly after starting the certification process an automatic test was launched by Amazon. The source IP 72.21.217.154 can be mapped to Amazon.com Inc., Seattle, USA. 
 
 All logs are retrieved from the Heroku logs.
