@@ -4,7 +4,7 @@ All logs are retrieved from the Heroku logs.
 
 ## Upgrade to Heroku's Hobby pricing plan
 ```
-2017-04-14T11:08:03.454124+00:00 app[api]: Scaled to console@0:Hobby rake@0:Hobby web@1:Hobby by user benno.schneider@gmail.com
+2017-04-14T11:08:03.454124+00:00 app[api]: Scaled to console@0:Hobby rake@0:Hobby web@1:Hobby by user ***
 2017-04-14T11:08:04.153641+00:00 heroku[web.1]: State changed from up to down
 2017-04-14T11:08:05.171892+00:00 heroku[web.1]: Stopping all processes with SIGTERM
 2017-04-14T11:08:05.349978+00:00 heroku[web.1]: Process exited with status 0
