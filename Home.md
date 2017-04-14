@@ -1,3 +1,3 @@
-# Welcome to the Witzmaschine wiki!
+# Welcome to the Witzmaschine Wiki!
 
 * [[Amazon Certification process]]
