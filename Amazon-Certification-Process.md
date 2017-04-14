@@ -1,6 +1,8 @@
 # Amazon Certification Process
 
-Shortly after starting the certification process an automatic test was launched by Amazon. All logs are retrieved from the Heroku logs.
+Shortly after starting the certification process an automatic test was launched by Amazon. The source IP 72.21.217.154 can be mapped to Amazon.com Inc., Seattle, USA. 
+
+All logs are retrieved from the Heroku logs.
 
 ## Upgrade to Heroku's Hobby pricing plan
 ```
@@ -25,7 +27,7 @@ Shortly after starting the certification process an automatic test was launched 
 2017-04-14T11:08:10.193841+00:00 heroku[web.1]: State changed from starting to up
 ```
 ## First check by Amazon
-The source IP 72.21.217.154 can be mapped to Amazon. The first request is valid and served within 371ms. 
+The first request is valid and served within 371ms. 
 ```
 2017-04-14T11:11:11.025453+00:00 app[web.1]: I, [2017-04-14T11:11:11.025333 #9]  INFO -- : tellMeAJoke processed
 2017-04-14T11:11:11.028948+00:00 app[web.1]: 72.21.217.154 - - [14/Apr/2017:11:11:11 +0000] "POST / HTTP/1.1" 200 961 0.3339
