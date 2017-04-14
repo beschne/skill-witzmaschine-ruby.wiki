@@ -56,3 +56,4 @@ At last a wrong signature.
 2017-04-14T11:16:26.113787+00:00 app[web.1]: 72.21.217.84 - - [14/Apr/2017:11:16:26 +0000] "POST / HTTP/1.1" 403 - 0.3731
 2017-04-14T11:16:26.136902+00:00 heroku[router]: at=info method=POST path="/" host=witzmaschine.herokuapp.com request_id=f61c5ec1-1d59-436b-98d7-914e02840a59 fwd="72.21.217.84" dyno=web.1 connect=0ms service=374ms status=403 bytes=641 protocol=https
 ```
+By answering these requests with 403 we should have passed this test.
