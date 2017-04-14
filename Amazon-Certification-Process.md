@@ -1,6 +1,6 @@
 # Amazon Certification Process
 
-Shortly after starting the certification process an automatic test was launched by Amazon
+Shortly after starting the certification process an automatic test was launched by Amazon. All logs are retrieved from the Heroku logs.
 
 ## Upgrade to Heroku's Hobby pricing plan
 ```
